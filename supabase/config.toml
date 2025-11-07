@@ -1,0 +1,10 @@
+project_id = "fvpcqwsmoezqwlhhbwlp"
+
+[functions.telegram-webhook]
+verify_jwt = false
+
+[functions.setup-telegram-webhooks]
+verify_jwt = true
+
+[functions.send-telegram-client-message]
+verify_jwt = true
